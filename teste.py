@@ -7,9 +7,10 @@ nome = st.text_input("Digite o seu nome:")
 if nome:
   st.write(nome.upper())
 
-python soma.py
-a = int(input("Digite o primeiro número: "))
-b = int(input("Digite o segundo número: "))
-print("A soma é:", a + b)
+numero = int(input("Digite um número: "))
+if numero % 2 == 0:
+    print("O número é par.")
+else:
+    print("O número é ímpar.")
 st.write ("Obrigada por utilizar o meu programa!")
   
