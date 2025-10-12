@@ -6,6 +6,7 @@ st.write ("Alô mundo, meu programa foi feito na FGV Direito Rio, durante as aul
 nome = st.text_input("Digite o seu nome:")
 if nome:
   st.write(nome.upper())
+  
 texto = input("Digite uma frase: ")
 vogais = "aeiouAEIOU"
 contador = 0
