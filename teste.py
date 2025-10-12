@@ -6,7 +6,6 @@ st.write ("Alô mundo, meu programa foi feito na FGV Direito Rio, durante as aul
 nome = st.text_input("Digite o seu nome:")
 if nome:
   st.write(nome.upper())
-
 numero = int(input("Digite um número: "))
 if numero % 2 == 0:
     print("O número é par.")
