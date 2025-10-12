@@ -13,7 +13,7 @@ contador = 0
 for letra in texto:
   if letra in vogais:
     contador += 1
-print ("A frase tem", contator, "vogais.")
+st.print ("A frase tem", contator, "vogais.")
 st. write ("Obrigada por utilizar o meu programa!")
 
 
