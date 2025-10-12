@@ -6,10 +6,12 @@ st.write ("Alô mundo, meu programa foi feito na FGV Direito Rio, durante as aul
 nome = st.text_input("Digite o seu nome:")
 if nome:
   st.write(nome.upper())
-numero = int(input("Digite um número: "))
-if numero % 2 == 0:
-    print("O número é par.")
-else:
-    print("O número é ímpar.")
+texto = input("Digite uma frase: ")
+vogais = "aeiouAEIOU"
+contador = 0
+for letra in texto:
+    if letra in vogais:
+        contador += 1
+print("A frase tem", contador, "vogais.")
 st.write ("Obrigada por utilizar o meu programa!")
   
